@@ -85,3 +85,5 @@ Karakteristik utama produk dengan kategori Enterprise Resource Planning adalah:
 
    - Integrasi data dengan hardware/perangkat bergerak.
    - Integrasi data dengan hardware/perangkat tidak bergerak.
+
+3. Biaya pengembangan > Rp. 100.000.000,00 (1 Tahun Pertama)
