@@ -75,5 +75,13 @@ Karakterisitik utama produk dengan kategori System Informasi Manajemen & Manufak
 Karakteristik utama produk dengan kategori Enterprise Resource Planning adalah:
 
 1. Integrasi bisnis secara total, baik internal maupun external perusahaan(Top Down).
+
    - Integrasi data dengan per-bank-an.
    - Integrasi data dengan provider.
+   - Integrasi data dengan mitra usaha.
+   - Integrasi data dengan aplikasi lain-nya.
+
+2. Kemudahan pemantauan dan manajemen aset dan bisnis.
+
+   - Integrasi data dengan hardware/perangkat bergerak.
+   - Integrasi data dengan hardware/perangkat tidak bergerak.
