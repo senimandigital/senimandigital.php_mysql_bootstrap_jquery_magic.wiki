@@ -1,0 +1,1 @@
+Welcome to the senimandigital.php_mysql_bootstrap_jquery_magic wiki!
